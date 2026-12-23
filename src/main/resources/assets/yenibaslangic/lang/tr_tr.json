@@ -1,0 +1,13 @@
+{
+  "block.yenibaslangic.zinc_ore": "Çinko Cevheri",
+  "block.yenibaslangic.deepslate_zinc_ore": "Derin Arduvaz Çinko Cevheri",
+  "block.yenibaslangic.tin_ore": "Kalay Cevheri",
+  "block.yenibaslangic.deepslate_tin_ore": "Derin Arduvaz Kalay Cevheri",
+  "item.yenibaslangic.raw_zinc": "Ham Çinko",
+  "item.yenibaslangic.zinc_ingot": "Çinko Külçesi",
+  "item.yenibaslangic.raw_tin": "Ham Kalay",
+  "item.yenibaslangic.tin_ingot": "Kalay Külçesi",
+  "item.yenibaslangic.bronze_ingot": "Bronz Külçesi",
+  "item.yenibaslangic.zinc_alloy_ingot": "Çinko Alaşımı Külçesi",
+  "itemGroup.yenibaslangic": "Create Oto M"
+}

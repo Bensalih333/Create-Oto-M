@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "yenibaslangic:zinc_ore",
+    "yenibaslangic:deepslate_zinc_ore",
+    "yenibaslangic:tin_ore",
+    "yenibaslangic:deepslate_tin_ore"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "block.yenibaslangic.zinc_ore": "Zinc Ore",
+  "block.yenibaslangic.deepslate_zinc_ore": "Deepslate Zinc Ore",
+  "block.yenibaslangic.tin_ore": "Tin Ore",
+  "block.yenibaslangic.deepslate_tin_ore": "Deepslate Tin Ore",
+  "item.yenibaslangic.raw_zinc": "Raw Zinc",
+  "item.yenibaslangic.zinc_ingot": "Zinc Ingot",
+  "item.yenibaslangic.raw_tin": "Raw Tin",
+  "item.yenibaslangic.tin_ingot": "Tin Ingot",
+  "item.yenibaslangic.bronze_ingot": "Bronze Ingot",
+  "item.yenibaslangic.zinc_alloy_ingot": "Zinc Alloy Ingot",
+  "itemGroup.yenibaslangic": "Create Oto M"
+}

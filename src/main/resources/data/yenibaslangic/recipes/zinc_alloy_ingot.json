@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "yenibaslangic:zinc_ingot"
+    },
+    {
+      "item": "yenibaslangic:zinc_ingot"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ],
+  "result": {
+    "item": "yenibaslangic:zinc_alloy_ingot",
+    "count": 2
+  }
+}

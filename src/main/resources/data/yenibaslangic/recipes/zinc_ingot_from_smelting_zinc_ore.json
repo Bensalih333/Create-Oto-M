@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "yenibaslangic:zinc_ore"
+  },
+  "result": "yenibaslangic:zinc_ingot",
+  "experience": 0.7,
+  "cookingtime": 200
+}
